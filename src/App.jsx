@@ -41,8 +41,9 @@ function App() {
       {/* Navbar */}
       <nav className="navbar">
         <div className="container">
-          <div className="logo">
-            <span className="text-primary">Gents</span> & Kids
+          <div className="logo" style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+            <img src="/logo.jpg" alt="GK Salon Logo" style={{ height: '40px', width: 'auto' }} />
+            <span><span className="text-primary">GENTS</span> & KIDS</span>
           </div>
           <ul className="nav-links">
             <li><a href="#home">Home</a></li>
@@ -139,6 +140,15 @@ function App() {
             </div>
             <div className="gallery-item">
               <img src="/shop-img-5.jpg" alt="Kids Section" />
+            </div>
+            <div className="gallery-item">
+              <img src="/shop-img-6.jpg" alt="Kids Haircut" />
+            </div>
+            <div className="gallery-item">
+              <img src="/shop-img-7.jpg" alt="Kids Cartoon Wall" />
+            </div>
+            <div className="gallery-item">
+              <img src="/shop-img-8.jpg" alt="Gents Salon Area" />
             </div>
             <div className="gallery-item">
               <img src="/shop-img-2.jpg" alt="Salon Setup" />
