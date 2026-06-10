@@ -214,7 +214,8 @@ function App() {
       {/* Footer */}
       <footer className="footer">
         <div className="container">
-          <p className="text-muted">&copy; {new Date().getFullYear()} Gents & Kids Hair Design Studio. All rights reserved.</p>
+          <p className="text-muted" style={{ marginBottom: '0.5rem' }}>&copy; {new Date().getFullYear()} Gents & Kids Hair Design Studio. All rights reserved.</p>
+          <p className="text-muted" style={{ fontSize: '0.9rem' }}>Designed by <span className="text-primary">Ajo John</span></p>
         </div>
       </footer>
     </div>
